@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Квартира — Квартиры в Ленске</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html#about" class="logo">Квартиры в Ленске</a>
+            <nav class="menu" id="menu">
+                <a href="index.html#about">О нас</a>
+                <a href="index.html#catalog">Каталог квартир</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="apartment-page">
+        <div class="container">
+            <a class="apartment-back" href="index.html#catalog">← Вернуться в каталог</a>
+            <div class="apartment-title">
+                <h1 id="apartment-title">Квартира</h1>
+                <p id="apartment-address"></p>
+            </div>
+
+            <div class="apartment-gallery-shell">
+                <div class="swiper apartment-gallery" aria-label="Фотографии квартиры">
+                    <div class="swiper-wrapper" id="gallery-slides"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <div class="swiper-button-prev" aria-label="Предыдущее фото"></div>
+                <div class="swiper-button-next" aria-label="Следующее фото"></div>
+            </div>
+
+            <section class="apartment-details" aria-labelledby="details-heading">
+                <h2 id="details-heading">Описание квартиры</h2>
+                <div class="apartment-facts">
+                    <div class="apartment-fact">
+                        <span>Комнаты</span>
+                        <strong id="apartment-rooms"></strong>
+                    </div>
+                    <div class="apartment-fact">
+                        <span>Кровати</span>
+                        <strong id="apartment-beds"></strong>
+                    </div>
+                    <div class="apartment-fact">
+                        <span>Стоимость</span>
+                        <strong id="apartment-price"></strong>
+                    </div>
+                </div>
+                <a class="btn" href="index.html#contacts">Связаться с нами</a>
+            </section>
+        </div>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографий">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть просмотр">×</button>
+        <div class="lightbox-carousel">
+            <div class="swiper lightbox-swiper">
+                <div class="swiper-wrapper" id="lightbox-slides"></div>
+            </div>
+            <div class="swiper-button-prev" aria-label="Предыдущее фото"></div>
+            <div class="swiper-button-next" aria-label="Следующее фото"></div>
+        </div>
+    </div>
+
+    
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2>Наши преимущества</h2>
+            <div class="adv-list">
+                <div class="adv-card">
+                    <div class="adv-icon"><img class="adv-icon-img" src="./img/icon/icon-1.png" alt=""></div>
+                    <h3>Удобства и оборудование в квартире</h3>
+                    <p>В каждой квартире есть чайник и вся необходимая посуда: тарелки, кружки, столовые приборы.
+                        Приезжайте с одним чемоданом — остальное уже на месте.</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><img class="adv-icon-img" src="./img/icon/icon-2.png" alt=""></div>
+                    <h3>Для юр.лиц</h3>
+                    <p>Работаем с организациями: заключаем договоры, оформляем чеки и закрывающие документы для
+                        бухгалтерии.</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><img class="adv-icon-img" src="./img/icon/icon-3.png" alt=""></div>
+                    <h3>Чистота и свежее бельё</h3>
+                    <p>Перед каждым заселением делаем уборку и выдаём чистое постельное бельё и полотенца.</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><img class="adv-icon-img" src="./img/icon/icon-4.png" alt=""></div>
+                    <h3>Удобное заселение</h3>
+                    <p>Встретим в удобное для вас время и лично передадим ключи — без лишних ожиданий.</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><img class="adv-icon-img" src="./img/icon/icon-5.png" alt=""></div>
+                    <h3>Квартира там, где удобно</h3>
+                    <p>Подберём вариант рядом с нужным вам местом.</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><img class="adv-icon-img" src="./img/icon/icon-6.png" alt=""></div>
+                    <h3>Всегда на связи</h3>
+                    <p>Отвечаем по телефону и в мессенджерах, быстро решаем любые вопросы во время проживания.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2>Контакты</h2>
+            <div class="contact-list">
+                <div class="contact-group">
+                    <h3>Телефоны</h3>
+                    <div class="phones">
+                        <a href="tel:+79841113303">+7 (984) 111-33-03</a>
+                        <a href="tel:+79933703303">+7 (993) 370-33-03</a>
+                        <a href="tel:+79833133303">+7 (983) 313-33-03</a>
+                    </div>
+                </div>
+                <div class="contact-group">
+                    <h3>Почтовый ящик</h3>
+                    <a class="email" href="mailto:tinors.lensk@mail.ru">tinors.lensk@mail.ru</a>
+                    <div class="msgs">
+                        <a href="https://max.ru/u/f9LHodD0cOIq8TreKkeJ_PHU6sIaDWluPXt-7VZBUPPU1HbN3tvzx2Kl_mk"
+                            title="Max"><img src="./img/icon/MAX-32x32.png" alt="Max"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">ИНН: 141400585192 ИП: Орлова.</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+    <script src="js/apartment.js"></script>
+</body>
+
+</html>
